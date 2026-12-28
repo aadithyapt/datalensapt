@@ -2,7 +2,7 @@ import tempfile
 import unittest
 from pathlib import Path
 import pandas as pd
-import datalenspt as dl
+import datalensapt as dl
 
 
 class Checks(unittest.TestCase):

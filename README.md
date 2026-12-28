@@ -1,4 +1,4 @@
-# DataLensPT
+# DataLensAPT
 
 Profile pandas tables and measure churn without counting customers twice. Python 3.10+. MIT licensed.
 
@@ -7,7 +7,7 @@ From the unzipped project folder, run `python -m pip install .` and then run thi
 
 ```python
 import pandas as pd
-import datalenspt as dl
+import datalensapt as dl
 
 df = pd.read_csv("examples/trials.csv")
 print(dl.churn_analysis(df, group="channel", event="lost", customer="id"))
@@ -26,7 +26,7 @@ Referral has one loss among two customers (50%). Search has one among three (33.
 | outlier_report(df) | Numeric values outside 1.5 IQR fences, counted per column |
 | correlation_report(df) | Pairwise Pearson correlations, undefined for constant columns |
 | churn_analysis(df, group, event, customer) | Group totals, event counts and fractional rates |
-| generate_report(df, path="datalenspt.html") | Writes or replaces a local HTML file and returns its path |
+| generate_report(df, path="datalensapt.html") | Writes or replaces a local HTML file and returns its path |
 
 Use flat tables with unique string column names. Numeric checks ignore infinities. Exclude identifiers from correlations. The report includes column names and aggregate statistics, so review before sharing. For churn, use one observation per customer and numeric 0/1 events. IDs and groups are converted to trimmed text. Load IDs as strings to preserve leading zeros.
 

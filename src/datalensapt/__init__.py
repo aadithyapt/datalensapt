@@ -63,18 +63,18 @@ def churn_analysis(df, group, event, customer):
     return x.groupby(group)[event].agg(customers="size", events="sum", rate="mean")
 
 
-def generate_report(df, path="datalenspt.html"):
+def generate_report(df, path="datalensapt.html"):
     """Write a local aggregate HTML report without sample rows."""
     sections = [("Columns", data_summary(df)), ("Missing values (%)", missing_report(df)),
                 ("Outliers · 1.5 × IQR", outlier_report(df)),
                 ("Pearson correlation", correlation_report(df))]
-    html = """<!doctype html><meta charset="utf-8"><title>DataLensPT profile</title>
+    html = """<!doctype html><meta charset="utf-8"><title>DataLensAPT profile</title>
 <style>body{font:16px system-ui;color:#163341;background:#f4f8f8;margin:5% auto;
 max-width:1040px;padding:1rem}h2{margin-top:2em;color:#09675e}
 section{overflow:auto}table{width:100%;border-collapse:collapse;background:white}
 th,td{text-align:right;padding:.7rem;border-bottom:1px solid #dde7e9}
 th:first-child{text-align:left}thead{background:#163341;color:white}</style>"""
-    html += f"<h1>DataLensPT</h1><p>{len(df):,} rows · {len(df.columns)} columns · "
+    html += f"<h1>DataLensAPT</h1><p>{len(df):,} rows · {len(df.columns)} columns · "
     html += f"{df.duplicated().sum():,} repeated rows after first occurrence</p>"
     for title, table in sections:
         body = table.to_html(escape=True, border=0, float_format=lambda v: f"{v:.3f}",
