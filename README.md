@@ -7,17 +7,11 @@
 
 Review a pandas table before you analyse it. Find missing values, investigate repeated rows and share a quality report without including individual records.
 
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/aadithyapt/datalensapt/blob/main/examples/DataLensAPT_Quickstart.ipynb) · [View the commented notebook](examples/DataLensAPT_Quickstart.ipynb)
+
 ## Install
 
-For the latest published release, run `python -m pip install datalensapt`.
-
-**Version 0.2.0 on GitHub** includes the interactive dashboard, score, suggestions, charts and exports below. To use these features before the PyPI release, install from the repository with Git installed.
-
-```bash
-python -m pip install "git+https://github.com/aadithyapt/datalensapt.git@main"
-```
-
-In Colab use `%pip install "git+https://github.com/aadithyapt/datalensapt.git@main"` in a fresh runtime before importing the library.
+Run `python -m pip install datalensapt` for the latest release. The notebook uses `datalensapt==0.2.0` to reproduce the example results. In a fresh Colab runtime, choose **Runtime → Run all** to generate HTML, Excel and PDF reports in one ZIP file.
 
 ## Your first report
 
