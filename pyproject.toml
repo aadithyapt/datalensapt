@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "datalenspt"
+version = "0.1.0"
+description = "Profile pandas tables and validate customer-level churn rates"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["pandas>=2.2", "numpy>=1.26"]
+authors = [{name = "Adithya P T"}]
+license = "MIT"
+
+[project.urls]
+Source = "https://github.com/aadithyapt/datalenspt"
+
+[tool.setuptools.packages.find]
+where = ["src"]
